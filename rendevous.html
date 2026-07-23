@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rendez-vous</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+</head>
+<body>
+
+    <header>
+    <div  class="entete">  
+     <h1>CENTRE HOSPITALIER  POPULATION HAITIENNE</h1>
+            
+    </div>
+    
+   <nav class="navbar">
+<div class="logo">
+
+<img src="logo.png" alt="logo">                                                                  
+  
+</div>
+
+<div class="Menu">
+  <ul>
+   <li><a href="index.html"> Acceuil</a></li>
+   <li><a href="docteur.html"> Docteur</a></li>
+   <li><a href="service.html"> Service </a></li>
+   <li><a href="rendevous.html"> Rendez-vous </a></li>
+  <li><a href="Contact.html"> contact </a></li>
+</ul>
+</div>
+</nav> 
+</header>
+
+
+
+
+<form class="formulaire ">
+    <div class="rendevous"> 
+    <fieldset>
+    <!--seksyon pouw chwazi pou ki moun-->
+        <h2>
+            <p><u>Pour qui voulez-vous prendre ce rendez-vous :</u></p>
+        </h2>
+    <input type="radio" id="moi"name="pour_qui"value="moi" >
+    <label for="moi">Moi:</label>
+
+
+    <input type="radio" id="proche"name="pour_qui"value="proche">
+    <label for="proche">un proche:</label>
+
+
+    <input type="radio" id="enfant"name="pour_qui"value="enfant">
+    <label for="enfant">un enfant:</label>
+`                 
+    <br><br>
+
+    <!--kek lot detay senp pou lopital la-->
+    
+    <label>Nom du patient :</label>
+    <input type=" text"name="nom" required>
+
+    <br><br>
+   <label>Nom du Docteur :</label>
+    <input type=" text"name="Nom du Docteur " required>
+<br><br>
+    <label>Date :</label>
+    <input type="date" name="date" required>
+
+    <br><br>
+      <div class="bouton2">
+    <input type="submit" value="Prenez rendez-vous" required>
+</div>
+  </fieldset>
+  <div class="form1">
+ <p>vos questions nous seront très utiles</p>
+        
+ <textarea name="commentaire" placeholder="vos commentaires" rows="10" cols="100" required></textarea><br>
+<button name="Envoyercommentaire" type="submit">Envoyer</button>
+       </div>     
+            
+            </div>
+     </form>  
+<br><br><br><br><br><br>
+<button>
+<a href="service.html" class="previous">&laquo; Precedente</a>
+</button>
+<button>
+<a href="Contact.html" class="next">Suivante &raquo;</a>
+</button>
+ 
+
+
+
+
+ <footer class="pied">
+            <div class="pied-page">
+                <div class="footer-hopital">
+                    <h2>Hopital Population Haitienne </h2>
+                    <p>Cet hôpital est spécialisé dans les différents services cités ci-dessous en pied de page. Chaque service joue un rôle essentiel pour que l’hôpital fonctionne comme une véritable équipe multidisciplinaire.</p>
+                </div>
+
+                <!-- <div class="footer-hopital">
+                    <h3>Lien rapide</h3>
+                    <ul class="lien">
+                        <li><a href="#">Action 1</a></li>
+                        <li><a href="#">Action 2</a></li>
+                        <li><a href="#">Action 3</a></li>
+                        <li><a href="#">Action 4</a></li>
+                    </ul>
+                </div> -->
+
+                <div class="footer-hopital">
+                    <h3>Contactez-nous</h3>
+                    <p>Téléphone : (509) 364554-28 </p>
+                    <p>Email : hopitalpopuhai12@gmail.com</p>
+                    <p>WhatsApp : (509) 3351-6764 | 3680-0254</p>
+                </div>
+
+                <div class="footer-hopital">
+                    <h3>Les differnts services medicaux offerts</h3>
+                    <p>Gynecologie</p>
+                    <p>Chirugien</p>
+                    <p>Pédiatrie</p>
+                    <p>Cardiologie </p>
+                    <p>Neurologie </p>
+                    <p>Oncologie </p>
+                    <p>Médecine interne</p>
+                </div>
+            </div>
+
+            <div class="footer-hopi">
+              <p>&copy; Hopital Population Haitenne  | Tous droits réservés | Contactez-nous | </p><br>
+         
+              <img src="instagrame.png" alt="photo">
+              <img src="facebook.png" alt="photo">
+              <img src="ticktop.png" alt="photo">
+                   </div>
+        </footer>
+
+</main>
+            
+            
+    
+</body>
+</html>

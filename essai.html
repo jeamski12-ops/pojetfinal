@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'inscription</title>
+    <style>
+        /* Quelques styles de base pour rendre le formulaire présentable */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .inscription-form {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+        .inscription-form h2 {
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .form-groupe {
+            margin-bottom: 15px;
+        }
+        .form-groupe label {
+            display: block;
+            margin-bottom: 5px;
+            color: #666;
+        }
+        .form-groupe input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Assure que le padding n'élargit pas l'input */
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #5c67f2;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #4a54e1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="inscription-form">
+        <h2>Pour qui voulez-vous prendre ce rendez-vous :</h2>
+        <!-- Remplacez l'attribut action par l'URL de votre script de traitement -->
+        <form action="a" method="POST">
+            
+            <div class="form-groupe">
+                <label for="nom">Nom complet :</label>
+                <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+            </div>
+
+            <div class="form-groupe">
+                <label for="email">Adresse email :</label>
+                <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+            </div>
+
+            <div class="form-groupe">
+                <label for="mdp">Mot de passe :</label>
+                <input type="password" id="mdp" name="mot de passe" placeholder="••••••••" required>
+            </div>
+
+            <div class="form-groupe">
+                <button type="submit">S'inscrire</button>
+            </div>
+            
+        </form>
+    </div>
+
+</body>
+</html>
